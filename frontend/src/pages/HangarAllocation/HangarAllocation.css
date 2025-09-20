@@ -1,0 +1,58 @@
+.allocation-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 25px;
+  background-color: whitesmoke;
+}
+
+.allocation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg); /* Black */
+  cursor: pointer;
+}
+
+.allocation-form input,
+.allocation-form button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.allocation-form input{
+background-color: aliceblue;
+border-color: black;
+color:black;
+}
+
+.allocation-form button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.allocation-form button:hover {
+  background-color: #2563eb;
+}
+
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.success-text {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.error-text {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
